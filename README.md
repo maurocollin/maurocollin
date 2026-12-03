@@ -1,6 +1,6 @@
 ### Olá, eu sou o Mauro Collin 👋
 
-**Analista de Sistemas** com mais de 12 anos de experiência em infraestrutura de TI, administração de servidores, redes e desenvolvimento de soluções para automação e análise de dados.
+**Analista de Sistemas** com mais de 20 anos de experiência em infraestrutura de TI, administração de servidores, redes e desenvolvimento de soluções para automação e análise de dados.
 
 - 🎓 Graduado em **Análise e Desenvolvimento de Sistemas** (Estácio)
 - 📚 Cursando **MBA em Gestão da Tecnologia da Informação**
